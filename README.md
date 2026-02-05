@@ -18,6 +18,34 @@ The Glossary is also worth going through.
 
 ---
 
+## 📓 Notebooks Summary
+
+This repository contains **77 Jupyter notebooks** covering all topics in the Python tutorial:
+
+| Chapter | Topic | Notebooks |
+|---------|-------|:---------:|
+| 1 | Whetting Your Appetite | 1 |
+| 2 | Using the Interpreter | 6 |
+| 3 | Informal Introduction | 6 |
+| 4 | Control Flow Tools | 18 |
+| 5 | Data Structures | 6 |
+| 6 | Modules | 5 |
+| 7 | Input and Output | 3 |
+| 8 | Errors and Exceptions | 8 |
+| 9 | Classes | 9 |
+| 10 | Standard Library | 6 |
+| 11 | Standard Library II | 3 |
+| 12 | Virtual Environments | 2 |
+| 13 | What Now | 1 |
+| 14 | Interactive Editing | 1 |
+| 15 | Floating-Point | 1 |
+| 16 | Appendix | 1 |
+| | **Total** | **77** |
+
+Each notebook is named after its topic (e.g., `4.1_if_statements.ipynb`, `9.5_inheritance.ipynb`) and contains explanations with runnable code examples.
+
+---
+
 ## Table of Contents
 
 1. [Whetting Your Appetite](#1-whetting-your-appetite)
